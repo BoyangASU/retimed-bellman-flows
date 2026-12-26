@@ -1,0 +1,19 @@
+# OGBench environment and datasets.  Version 1.1.0 matches the PCBF runs.
+ogbench == 1.1.0
+gymnasium == 0.29.1
+numpy == 1.26.4
+
+# JAX/Flax training stack (CUDA 12, as used for the A100 experiments).
+jax[cuda12] >= 0.4.26
+flax >= 0.8.4
+optax >= 0.2.2
+distrax >= 0.1.5
+
+# Configuration, progress reporting, logging, and video support.
+absl-py >= 2.1.0
+ml_collections >= 1.1.0
+tqdm >= 4.66.0
+wandb >= 0.19.11
+Pillow >= 10.0.0
+moviepy >= 2.1.2
+imageio >= 2.37.0
