@@ -94,18 +94,6 @@ Output goes to `exp/<wandb_run_group>/<run_name>/`:
 | `compute.csv`, `compute_summary.json` | Wall-clock timing |
 | `params_<step>.pkl` | Checkpoints every `--save_interval` steps |
 
-### Rendering a demo GIF
-
-```bash
-MUJOCO_GL=egl python render_demo.py \
-  --run_dir=exp/cube-double_task1/sd000_... \
-  --restore_epoch=1000000 \
-  --num_episodes=30 --num_keep=3 \
-  --out=figures/demo_cube_double_task1.gif
-```
-
-The environment and agent settings are read from the run's `flags.json`.
-
 ### Flags
 
 | Flag | Default | Meaning |
@@ -242,7 +230,6 @@ In these evaluations ReBF and PCBF share the data, actor, candidate actions, and
 ```
 retimed-bellman-flows/
 ├── main.py                 # Training and evaluation entry point (OGBench / D4RL Adroit)
-├── render_demo.py          # Roll out a checkpoint and save a demo GIF
 ├── agents/
 │   ├── __init__.py         # Agent registry
 │   └── rebf.py             # ReBF agent: critic target, actor, policy extractor
