@@ -264,11 +264,11 @@ retimed-bellman-flows/
 ## Citation
 
 ```bibtex
-@inproceedings{xu2027retimed,
+@article{xu2026retimed,
   title={Retimed Bellman Flows: Escaping the Impossible Triangle of Velocity Bootstrapping},
   author={Xu, Boyang and Chen, Shengzhe and Yan, Hao},
-  booktitle={International Conference on Learning Representations (ICLR)},
-  year={2027}
+  journal={arXiv preprint arXiv:2609.32828},
+  year={2026}
 }
 ```
 
